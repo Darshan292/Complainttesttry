@@ -1,0 +1,54 @@
+.admin-page{
+
+  padding:40px;
+}
+
+.admin-page h1{
+
+  margin-bottom:30px;
+}
+
+.cards{
+
+  display:flex;
+
+  gap:20px;
+
+  flex-wrap:wrap;
+
+  margin-bottom:40px;
+}
+
+.table-box{
+
+  background:
+  rgba(255,255,255,0.12);
+
+  backdrop-filter:blur(20px);
+
+  border-radius:20px;
+
+  padding:20px;
+}
+
+table{
+
+  width:100%;
+
+  border-collapse:collapse;
+
+  color:white;
+}
+
+th,td{
+
+  padding:16px;
+
+  text-align:left;
+}
+
+tr{
+
+  border-bottom:
+  1px solid rgba(255,255,255,.15);
+}
