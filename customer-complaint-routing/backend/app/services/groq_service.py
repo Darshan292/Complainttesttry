@@ -45,6 +45,16 @@ Low
 Medium
 High
 
+emotion MUST be one of:
+Anger
+Fear
+Frustration
+Confusion
+Satisfaction
+Urgency
+Disappointment
+Neutral
+
 Return format:
 
 {{

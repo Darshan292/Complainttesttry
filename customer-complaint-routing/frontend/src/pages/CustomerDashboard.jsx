@@ -99,27 +99,77 @@ function CustomerDashboard() {
 
     <div className="customer-page">
 
-      <div className="profile-card">
+    <div className="profile-card">
 
-        <h2>
-          Welcome,
-        </h2>
+  <div className="profile-info">
+
+    <div className="profile-header">
+
+      <div>
 
         <h1>
           {user.name}
         </h1>
 
         <p>
-          Tier: Gold Customer
-        </p>
-
-        <p>
-          Total Tickets:
-          {" "}
-          {tickets.length}
+          Customer Support Portal
         </p>
 
       </div>
+
+      <span className="tier-badge">
+        Gold Tier
+      </span>
+
+    </div>
+
+  </div>
+
+  <div className="stats-row">
+
+    <div className="mini-stat">
+      <span>
+        {tickets.length}
+      </span>
+      <p>Total</p>
+    </div>
+
+    <div className="mini-stat open-stat">
+      <span>
+        {
+          tickets.filter(
+            t => t.status === "OPEN"
+          ).length
+        }
+      </span>
+      <p>Open</p>
+    </div>
+
+    <div className="mini-stat progress-stat">
+      <span>
+        {
+          tickets.filter(
+            t => t.status === "IN_PROGRESS"
+          ).length
+        }
+      </span>
+      <p>In Progress</p>
+    </div>
+
+    <div className="mini-stat closed-stat">
+      <span>
+        {
+          tickets.filter(
+            t => t.status === "CLOSED"
+          ).length
+        }
+      </span>
+      <p>Closed</p>
+    </div>
+
+  </div>
+
+</div>
 
       <div className="create-ticket-card">
 
@@ -186,9 +236,9 @@ function CustomerDashboard() {
               <h3>
                 {ticket.category}
               </h3>
-
+              
               <p>
-                {ticket.subcategory}
+                <b>{ticket.subcategory}</b>
               </p>
 
               <p>

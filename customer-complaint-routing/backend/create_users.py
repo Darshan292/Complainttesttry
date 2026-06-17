@@ -7,20 +7,36 @@ db = SessionLocal()
 
 admin = User(
     name="Admin",
-    email="admin@company.com",
+    email="admin@.com",
     password="password123",
     role="admin"
 )
 
-customer = User(
+customer1 = User(
     name="John",
-    email="user@company.com",
-    password="password123",
+    email="john@gmail.com",
+    password="123456",
+    role="customer"
+)
+
+customer2 = User(
+    name="Ava",
+    email="ava@gmail.com",
+    password="123456",
+    role="customer"
+)
+
+customer3 = User(
+    name="Smith",
+    email="smith@gmail.com",
+    password="123456",
     role="customer"
 )
 
 db.add(admin)
-db.add(customer)
+db.add(customer1)
+db.add(customer2)
+db.add(customer3)
 
 db.commit()
 

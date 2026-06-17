@@ -69,4 +69,10 @@ class AnalysisService:
          "escalation_required"
       ]
 
+      print("=" * 50)
+      print("ANALYSIS RESULT")
+      print(raw)
+      print(parsed)
+      print("=" * 50)
+
       return parsed

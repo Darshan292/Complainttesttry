@@ -57,6 +57,7 @@ catch(error){
 return ( <div>
 
   <div className="logo">
+    <span className="logo-dot"></span>
     AI Powered Support Operations
   </div>
 

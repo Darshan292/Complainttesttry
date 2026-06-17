@@ -8,7 +8,12 @@ class TicketService:
         db,
         request,
         analysis
-    ):
+    ):  
+
+        print("=" * 50)
+        print("CREATE TICKET INPUT")
+        print(request)
+        print("=" * 50)
 
         ticket = Complaint(
 
