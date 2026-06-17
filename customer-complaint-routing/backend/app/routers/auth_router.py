@@ -18,10 +18,14 @@ router = APIRouter(
 
 @router.post("/login")
 def login(
+
     request: LoginRequest,
     db: Session = Depends(get_db)
 ):
-
+    print("=" * 50)
+    print("LOGIN API HIT")
+    print("EMAIL:", request.email)
+    print("=" * 50)
     user = login_user(
         request.email,
         request.password,

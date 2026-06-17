@@ -31,6 +31,11 @@ def update_ticket_status(
     request: StatusUpdate,
     db: Session = Depends(get_db)
 ):
+    print("=" * 50)
+    print("UPDATE STATUS API HIT")
+    print("TICKET:", ticket_id)
+    print("NEW STATUS:", request.status)
+    print("=" * 50)
     ticket = db.query(Complaint).filter(
         Complaint.id == ticket_id
     ).first()
